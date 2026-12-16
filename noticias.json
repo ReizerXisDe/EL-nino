@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:37:59.964533+00:00",
+  "updated_at": "2026-12-16T21:07:49.799763+00:00",
   "window_days": 90,
   "items": [
     {
@@ -18,6 +18,15 @@
       "description": "Campinas confirma terceira morte por febre maculosa em 2026 CNN Brasil",
       "source": "CNN Brasil",
       "category": "Zoonoses e saúde pública",
+      "language": "Português"
+    },
+    {
+      "title": "Sanidade Animal - Campanha de atualização dos rebanhos segue em vigor até o dia 30 de novembro - Defesa Agropecuária do Estado de São Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUUwUjAyNTJuMms0Y0cydHYtMUJUazQ1LUpBYi1VY0lFMHBPeVRfaUNfS2l2ZVpOcm5IaTBKVWM0ekF5SUtJSFVjeWtyNWFtUWJjd3RzellZWGJXaGl4Wk1RSTdscjFmRGNMUGdPeGFXWUFwSWZRWmYwMkhmbFkzYi1sZE9fUG9NNVMwLTNkRTVwYUd4VC1VcGFkM3hoeHFjQ0R3S0dyNUtvdHBvWlRrX2RwVTN0Ui0wNlktQ0pEYkxsajUtTUluZjZ1eGZBbGU0MDQ3bVNMV0dXMUxoQ2dmejRiYXprMjhjV0c2TnFB?oc=5",
+      "pubDate": "2026-11-18T08:00:00+00:00",
+      "description": "Sanidade Animal - Campanha de atualização dos rebanhos segue em vigor até o dia 30 de novembro Defesa Agropecuária do Estado de São Paulo",
+      "source": "Defesa Agropecuária do Estado de São Paulo",
+      "category": "Animais de produção",
       "language": "Português"
     },
     {
@@ -48,6 +57,6 @@
       "language": "English"
     }
   ],
-  "count": 5,
+  "count": 6,
   "note": "Manchetes agregadas via Google News RSS. Verifique a publicação original e fontes oficiais antes de usar informações sanitárias."
 }
