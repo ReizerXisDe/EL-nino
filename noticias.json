@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:52:53.882277+00:00",
+  "updated_at": "2026-12-18T22:03:17.146435+00:00",
   "window_days": 90,
   "items": [
     {
@@ -9,15 +9,6 @@
       "description": "CNA debate sanidade animal, legislação trabalhista e fortalecimento das Cadecs Portal CNA Brasil",
       "source": "Portal CNA Brasil",
       "category": "Animais de produção",
-      "language": "Português"
-    },
-    {
-      "title": "Campinas confirma terceira morte por febre maculosa em 2026 - CNN Brasil",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXh4aVhUbTE5NHpEa1dUeU43WFlIQ1FCOWY3SGMzRldCOWJ3YTVhOUZhV1lmZlVVZFVKTmRzWGRHZGpBaTQxS29zZDF0ZGV2d0JGYWMwRWJ1cjUwYWhkNGE2b3o2dW1JV2lHTVdOUEMwbkxGYndQbThkZnJESDM2X0dSVVJGNzhnLVM1YlBXS3l0TnprWDc4VnJqYTFYSUhoS2RkV3JTSXNPb25HN3c?oc=5",
-      "pubDate": "2026-11-18T08:00:00+00:00",
-      "description": "Campinas confirma terceira morte por febre maculosa em 2026 CNN Brasil",
-      "source": "CNN Brasil",
-      "category": "Zoonoses e saúde pública",
       "language": "Português"
     },
     {
@@ -57,6 +48,6 @@
       "language": "English"
     }
   ],
-  "count": 6,
+  "count": 5,
   "note": "Manchetes agregadas via Google News RSS. Verifique a publicação original e fontes oficiais antes de usar informações sanitárias."
 }
