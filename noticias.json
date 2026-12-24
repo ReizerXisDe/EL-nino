@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:59:35.613751+00:00",
+  "updated_at": "2026-12-24T22:59:38.048433+00:00",
   "window_days": 90,
   "items": [
     {
@@ -25,6 +25,15 @@
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcUUwUjAyNTJuMms0Y0cydHYtMUJUazQ1LUpBYi1VY0lFMHBPeVRfaUNfS2l2ZVpOcm5IaTBKVWM0ekF5SUtJSFVjeWtyNWFtUWJjd3RzellZWGJXaGl4Wk1RSTdscjFmRGNMUGdPeGFXWUFwSWZRWmYwMkhmbFkzYi1sZE9fUG9NNVMwLTNkRTVwYUd4VC1VcGFkM3hoeHFjQ0R3S0dyNUtvdHBvWlRrX2RwVTN0Ui0wNlktQ0pEYkxsajUtTUluZjZ1eGZBbGU0MDQ3bVNMV0dXMUxoQ2dmejRiYXprMjhjV0c2TnFB?oc=5",
       "pubDate": "2026-11-18T08:00:00+00:00",
       "description": "Sanidade Animal - Campanha de atualização dos rebanhos segue em vigor até o dia 30 de novembro Defesa Agropecuária do Estado de São Paulo",
+      "source": "Defesa Agropecuária do Estado de São Paulo",
+      "category": "Animais de produção",
+      "language": "Português"
+    },
+    {
+      "title": "Sanidade Animal - Campanha de Atualização dos Rebanhos no segundo semestre começa neste domingo, dia 1º de novembro - Defesa Agropecuária do Estado de São Paulo",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSENUYzB2bHZaQVdRaWk0UldiWTlPbTctcnFrMDhNNGk0VDJ6QzlhZ2NEbEFQem4xNVF0c3pramhJQXZpX2RyaHU2U2hoR2ljQzl6cUh3dm9mZzN3MW54UnpiUVN6MW1PS1AwQm5kcFBfWmVkZDBGSTA0bGYxYjl5X1Q5UXVQODRFQU9TbV9uN2Q0TldiN0FnRjJvSmx3ZzEyenJ6R0x1Z2pxT2gxTWt3Q2xMRUR4MTlRR1R0WndQYS1EeXU4aFB1dV8wbzhYelM4R3NJeFVfdGh5UWpTRkVJNEtZelNnT1NYTUxSSDc0S3JZTURUQXA3TzZ1NXVlSjVTc0NEWGNPV201Zw?oc=5",
+      "pubDate": "2026-10-28T07:00:00+00:00",
+      "description": "Sanidade Animal - Campanha de Atualização dos Rebanhos no segundo semestre começa neste domingo, dia 1º de novembro Defesa Agropecuária do Estado de São Paulo",
       "source": "Defesa Agropecuária do Estado de São Paulo",
       "category": "Animais de produção",
       "language": "Português"
@@ -57,6 +66,6 @@
       "language": "English"
     }
   ],
-  "count": 6,
+  "count": 7,
   "note": "Manchetes agregadas via Google News RSS. Verifique a publicação original e fontes oficiais antes de usar informações sanitárias."
 }
